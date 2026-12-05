@@ -1,2 +1,5 @@
-# DAT
-Desarrollo de Aplicaciones en red
+## DAT- Desarrollo de Aplicaciones en Red
+Repositorio para las prácticas de la asignatura de Desarrollo de Aplicaciones en Red, cursada el segundo año del Máster de Ingenierías de Telecomunicación 2026/2027.
+
+
+
